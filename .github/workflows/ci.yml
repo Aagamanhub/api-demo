@@ -88,3 +88,8 @@ jobs:
             echo "No errors found";
             exit 0
           fi
+
+      # Print your name.
+      - name: Display your name.
+        run: |
+          echo "My name is Aagaman Parajuli."
